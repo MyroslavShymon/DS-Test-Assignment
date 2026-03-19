@@ -1,0 +1,71 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# =========================
+# PyCharm / IDE
+# =========================
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs / temp
+# =========================
+*.log
+logs/
+tmp/
+temp/
+
+# =========================
+# Model artifacts
+# =========================
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# Hugging Face / Trainer outputs
+checkpoint-*/
+runs/
+output/
+outputs/
+
+# Large generated image data
+task_2/data/animals/raw/*
+task_2/data/animals/intermediate/*
+task_2/data/animals/processed/*
+
+!task_2/data/animals/raw/.gitkeep
+!task_2/data/animals/intermediate/.gitkeep
+!task_2/data/animals/processed/.gitkeep
+
+# Trained models
+task_2/models/ner_model/*
+task_2/models/vision_model/*
+
+!task_2/models/ner_model/.gitkeep
+!task_2/models/vision_model/.gitkeep

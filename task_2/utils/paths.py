@@ -1,0 +1,27 @@
+from pathlib import Path
+
+TASK_2_ROOT = Path(__file__).resolve().parents[1]
+
+DATA_DIR = TASK_2_ROOT / "data"
+MODELS_DIR = TASK_2_ROOT / "models"
+
+NER_DATA_DIR = DATA_DIR / "ner"
+ANIMALS_DATA_DIR = DATA_DIR / "animals"
+
+ANIMALS_RAW_DIR = ANIMALS_DATA_DIR / "raw"
+ANIMALS_INTERMEDIATE_DIR = ANIMALS_DATA_DIR / "intermediate"
+ANIMALS_PROCESSED_DIR = ANIMALS_DATA_DIR / "processed"
+
+ANIMALS_TRAIN_DIR = ANIMALS_PROCESSED_DIR / "train"
+ANIMALS_VAL_DIR = ANIMALS_PROCESSED_DIR / "val"
+ANIMALS_TEST_DIR = ANIMALS_PROCESSED_DIR / "test"
+
+NER_MODEL_DIR = MODELS_DIR / "ner_model"
+VISION_MODEL_DIR = MODELS_DIR / "vision_model"
+
+NER_TRAIN_PATH = NER_DATA_DIR / "train.json"
+NER_VAL_PATH = NER_DATA_DIR / "val.json"
+NER_TEST_PATH = NER_DATA_DIR / "test.json"
+
+VISION_MODEL_PATH = VISION_MODEL_DIR / "best_model.pth"
+VISION_CLASS_MAPPING_PATH = VISION_MODEL_DIR / "class_to_idx.json"

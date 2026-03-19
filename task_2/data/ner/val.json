@@ -1,0 +1,3083 @@
+[
+  {
+    "text": "It is an elephant",
+    "tokens": [
+      "It",
+      "is",
+      "an",
+      "elephant"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "I guess this is cow.",
+    "tokens": [
+      "I",
+      "guess",
+      "this",
+      "is",
+      "cow",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "The image contains a cat.",
+    "tokens": [
+      "The",
+      "image",
+      "contains",
+      "a",
+      "cat",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "In the photo, there is a squirrel",
+    "tokens": [
+      "In",
+      "the",
+      "photo",
+      ",",
+      "there",
+      "is",
+      "a",
+      "squirrel"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "Is this dog?",
+    "tokens": [
+      "Is",
+      "this",
+      "dog",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This image features spider",
+    "tokens": [
+      "This",
+      "image",
+      "features",
+      "spider"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "Is it a squirrel?",
+    "tokens": [
+      "Is",
+      "it",
+      "a",
+      "squirrel",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "That is a cow.",
+    "tokens": [
+      "That",
+      "is",
+      "a",
+      "cow",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "In this picture, an elephant appears clearly.",
+    "tokens": [
+      "In",
+      "this",
+      "picture",
+      ",",
+      "an",
+      "elephant",
+      "appears",
+      "clearly",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "In this image, cat is visible",
+    "tokens": [
+      "In",
+      "this",
+      "image",
+      ",",
+      "cat",
+      "is",
+      "visible"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "In the image, a dog can be seen",
+    "tokens": [
+      "In",
+      "the",
+      "image",
+      ",",
+      "a",
+      "dog",
+      "can",
+      "be",
+      "seen"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Horse is shown in the image",
+    "tokens": [
+      "Horse",
+      "is",
+      "shown",
+      "in",
+      "the",
+      "image"
+    ],
+    "labels": [
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Sheep can be seen in the picture",
+    "tokens": [
+      "Sheep",
+      "can",
+      "be",
+      "seen",
+      "in",
+      "the",
+      "picture"
+    ],
+    "labels": [
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "I believe a spider is shown in the image.",
+    "tokens": [
+      "I",
+      "believe",
+      "a",
+      "spider",
+      "is",
+      "shown",
+      "in",
+      "the",
+      "image",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "It is unclear what this image contains.",
+    "tokens": [
+      "It",
+      "is",
+      "unclear",
+      "what",
+      "this",
+      "image",
+      "contains",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "In my opinion, this is a dog.",
+    "tokens": [
+      "In",
+      "my",
+      "opinion",
+      ",",
+      "this",
+      "is",
+      "a",
+      "dog",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This image most likely shows chicken.",
+    "tokens": [
+      "This",
+      "image",
+      "most",
+      "likely",
+      "shows",
+      "chicken",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "The photo shows a sheep.",
+    "tokens": [
+      "The",
+      "photo",
+      "shows",
+      "a",
+      "sheep",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "I guess this is elephant.",
+    "tokens": [
+      "I",
+      "guess",
+      "this",
+      "is",
+      "elephant",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This picture lacks detail",
+    "tokens": [
+      "This",
+      "picture",
+      "lacks",
+      "detail"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "I can see an elephant.",
+    "tokens": [
+      "I",
+      "can",
+      "see",
+      "an",
+      "elephant",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "I think this is a butterfly",
+    "tokens": [
+      "I",
+      "think",
+      "this",
+      "is",
+      "a",
+      "butterfly"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "The picture includes a spider.",
+    "tokens": [
+      "The",
+      "picture",
+      "includes",
+      "a",
+      "spider",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "That is cow",
+    "tokens": [
+      "That",
+      "is",
+      "cow"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "The picture includes horse",
+    "tokens": [
+      "The",
+      "picture",
+      "includes",
+      "horse"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "Is it spider",
+    "tokens": [
+      "Is",
+      "it",
+      "spider"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "I can see a sheep.",
+    "tokens": [
+      "I",
+      "can",
+      "see",
+      "a",
+      "sheep",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Would you say this is a dog?",
+    "tokens": [
+      "Would",
+      "you",
+      "say",
+      "this",
+      "is",
+      "a",
+      "dog",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Is it a dog?",
+    "tokens": [
+      "Is",
+      "it",
+      "a",
+      "dog",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Is this a cat?",
+    "tokens": [
+      "Is",
+      "this",
+      "a",
+      "cat",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "From this picture, I can recognize a spider",
+    "tokens": [
+      "From",
+      "this",
+      "picture",
+      ",",
+      "I",
+      "can",
+      "recognize",
+      "a",
+      "spider"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "I think this is a cow",
+    "tokens": [
+      "I",
+      "think",
+      "this",
+      "is",
+      "a",
+      "cow"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "Cat is shown in the image",
+    "tokens": [
+      "Cat",
+      "is",
+      "shown",
+      "in",
+      "the",
+      "image"
+    ],
+    "labels": [
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The image contains a butterfly.",
+    "tokens": [
+      "The",
+      "image",
+      "contains",
+      "a",
+      "butterfly",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Is this a chicken?",
+    "tokens": [
+      "Is",
+      "this",
+      "a",
+      "chicken",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "The picture contains a chicken.",
+    "tokens": [
+      "The",
+      "picture",
+      "contains",
+      "a",
+      "chicken",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Can this be sheep",
+    "tokens": [
+      "Can",
+      "this",
+      "be",
+      "sheep"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "This looks like dog.",
+    "tokens": [
+      "This",
+      "looks",
+      "like",
+      "dog",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This is cow",
+    "tokens": [
+      "This",
+      "is",
+      "cow"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "This picture features a cat.",
+    "tokens": [
+      "This",
+      "picture",
+      "features",
+      "a",
+      "cat",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Do you think this is cow?",
+    "tokens": [
+      "Do",
+      "you",
+      "think",
+      "this",
+      "is",
+      "cow",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "It might be a sheep.",
+    "tokens": [
+      "It",
+      "might",
+      "be",
+      "a",
+      "sheep",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "The photo contains elephant.",
+    "tokens": [
+      "The",
+      "photo",
+      "contains",
+      "elephant",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Is it cat",
+    "tokens": [
+      "Is",
+      "it",
+      "cat"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "That is butterfly",
+    "tokens": [
+      "That",
+      "is",
+      "butterfly"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "I believe the picture contains a cow.",
+    "tokens": [
+      "I",
+      "believe",
+      "the",
+      "picture",
+      "contains",
+      "a",
+      "cow",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "I guess this is horse.",
+    "tokens": [
+      "I",
+      "guess",
+      "this",
+      "is",
+      "horse",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "From this picture, I can recognize squirrel",
+    "tokens": [
+      "From",
+      "this",
+      "picture",
+      ",",
+      "I",
+      "can",
+      "recognize",
+      "squirrel"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "The photo is difficult to interpret visually.",
+    "tokens": [
+      "The",
+      "photo",
+      "is",
+      "difficult",
+      "to",
+      "interpret",
+      "visually",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "This image features squirrel",
+    "tokens": [
+      "This",
+      "image",
+      "features",
+      "squirrel"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "This picture does not help much.",
+    "tokens": [
+      "This",
+      "picture",
+      "does",
+      "not",
+      "help",
+      "much",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Chicken can be seen in the picture",
+    "tokens": [
+      "Chicken",
+      "can",
+      "be",
+      "seen",
+      "in",
+      "the",
+      "picture"
+    ],
+    "labels": [
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "That is sheep",
+    "tokens": [
+      "That",
+      "is",
+      "sheep"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "There is a dog in the photo.",
+    "tokens": [
+      "There",
+      "is",
+      "a",
+      "dog",
+      "in",
+      "the",
+      "photo",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "This photo is unclear",
+    "tokens": [
+      "This",
+      "photo",
+      "is",
+      "unclear"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The image shows cat.",
+    "tokens": [
+      "The",
+      "image",
+      "shows",
+      "cat",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "A cow can be seen in the picture.",
+    "tokens": [
+      "A",
+      "cow",
+      "can",
+      "be",
+      "seen",
+      "in",
+      "the",
+      "picture",
+      "."
+    ],
+    "labels": [
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The image contains cat.",
+    "tokens": [
+      "The",
+      "image",
+      "contains",
+      "cat",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "There is a chicken in the photo.",
+    "tokens": [
+      "There",
+      "is",
+      "a",
+      "chicken",
+      "in",
+      "the",
+      "photo",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "A chicken appears in the photo",
+    "tokens": [
+      "A",
+      "chicken",
+      "appears",
+      "in",
+      "the",
+      "photo"
+    ],
+    "labels": [
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The object in the image is unclear",
+    "tokens": [
+      "The",
+      "object",
+      "in",
+      "the",
+      "image",
+      "is",
+      "unclear"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Horse is in the picture.",
+    "tokens": [
+      "Horse",
+      "is",
+      "in",
+      "the",
+      "picture",
+      "."
+    ],
+    "labels": [
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "In the picture, a squirrel is shown.",
+    "tokens": [
+      "In",
+      "the",
+      "picture",
+      ",",
+      "a",
+      "squirrel",
+      "is",
+      "shown",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "I can see cat.",
+    "tokens": [
+      "I",
+      "can",
+      "see",
+      "cat",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "In the image, cat can be seen",
+    "tokens": [
+      "In",
+      "the",
+      "image",
+      ",",
+      "cat",
+      "can",
+      "be",
+      "seen"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The picture includes a dog.",
+    "tokens": [
+      "The",
+      "picture",
+      "includes",
+      "a",
+      "dog",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "The image includes spider.",
+    "tokens": [
+      "The",
+      "image",
+      "includes",
+      "spider",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "I think it is butterfly",
+    "tokens": [
+      "I",
+      "think",
+      "it",
+      "is",
+      "butterfly"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "Spider can be seen in the picture",
+    "tokens": [
+      "Spider",
+      "can",
+      "be",
+      "seen",
+      "in",
+      "the",
+      "picture"
+    ],
+    "labels": [
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The photo probably shows cow",
+    "tokens": [
+      "The",
+      "photo",
+      "probably",
+      "shows",
+      "cow"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "There is a sheep in the image",
+    "tokens": [
+      "There",
+      "is",
+      "a",
+      "sheep",
+      "in",
+      "the",
+      "image"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "This could be a sheep.",
+    "tokens": [
+      "This",
+      "could",
+      "be",
+      "a",
+      "sheep",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This is squirrel",
+    "tokens": [
+      "This",
+      "is",
+      "squirrel"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "This image features a horse",
+    "tokens": [
+      "This",
+      "image",
+      "features",
+      "a",
+      "horse"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "The image contains sheep.",
+    "tokens": [
+      "The",
+      "image",
+      "contains",
+      "sheep",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "A cat is shown in the image.",
+    "tokens": [
+      "A",
+      "cat",
+      "is",
+      "shown",
+      "in",
+      "the",
+      "image",
+      "."
+    ],
+    "labels": [
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "In the photo, there is a sheep",
+    "tokens": [
+      "In",
+      "the",
+      "photo",
+      ",",
+      "there",
+      "is",
+      "a",
+      "sheep"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "I can see elephant.",
+    "tokens": [
+      "I",
+      "can",
+      "see",
+      "elephant",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This image features a squirrel",
+    "tokens": [
+      "This",
+      "image",
+      "features",
+      "a",
+      "squirrel"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "The picture includes cow",
+    "tokens": [
+      "The",
+      "picture",
+      "includes",
+      "cow"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "In the image, squirrel can be seen",
+    "tokens": [
+      "In",
+      "the",
+      "image",
+      ",",
+      "squirrel",
+      "can",
+      "be",
+      "seen"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The image contains spider.",
+    "tokens": [
+      "The",
+      "image",
+      "contains",
+      "spider",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "The image shows chicken.",
+    "tokens": [
+      "The",
+      "image",
+      "shows",
+      "chicken",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Is it butterfly",
+    "tokens": [
+      "Is",
+      "it",
+      "butterfly"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "I guess this is squirrel.",
+    "tokens": [
+      "I",
+      "guess",
+      "this",
+      "is",
+      "squirrel",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "There is a cat in the picture.",
+    "tokens": [
+      "There",
+      "is",
+      "a",
+      "cat",
+      "in",
+      "the",
+      "picture",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "This image most likely shows butterfly.",
+    "tokens": [
+      "This",
+      "image",
+      "most",
+      "likely",
+      "shows",
+      "butterfly",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Maybe it is a butterfly.",
+    "tokens": [
+      "Maybe",
+      "it",
+      "is",
+      "a",
+      "butterfly",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "I can see a sheep here.",
+    "tokens": [
+      "I",
+      "can",
+      "see",
+      "a",
+      "sheep",
+      "here",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "I can see dog.",
+    "tokens": [
+      "I",
+      "can",
+      "see",
+      "dog",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This is dog",
+    "tokens": [
+      "This",
+      "is",
+      "dog"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "It might be a cow.",
+    "tokens": [
+      "It",
+      "might",
+      "be",
+      "a",
+      "cow",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Butterfly is shown in the image",
+    "tokens": [
+      "Butterfly",
+      "is",
+      "shown",
+      "in",
+      "the",
+      "image"
+    ],
+    "labels": [
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The picture contains elephant",
+    "tokens": [
+      "The",
+      "picture",
+      "contains",
+      "elephant"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "There is a dog in the picture.",
+    "tokens": [
+      "There",
+      "is",
+      "a",
+      "dog",
+      "in",
+      "the",
+      "picture",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Could this be cow",
+    "tokens": [
+      "Could",
+      "this",
+      "be",
+      "cow"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "To me, it looks like a butterfly.",
+    "tokens": [
+      "To",
+      "me",
+      ",",
+      "it",
+      "looks",
+      "like",
+      "a",
+      "butterfly",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "In this image, sheep is visible",
+    "tokens": [
+      "In",
+      "this",
+      "image",
+      ",",
+      "sheep",
+      "is",
+      "visible"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The animal in the picture is a dog.",
+    "tokens": [
+      "The",
+      "animal",
+      "in",
+      "the",
+      "picture",
+      "is",
+      "a",
+      "dog",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "The image includes an elephant",
+    "tokens": [
+      "The",
+      "image",
+      "includes",
+      "an",
+      "elephant"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "The image shows elephant.",
+    "tokens": [
+      "The",
+      "image",
+      "shows",
+      "elephant",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Would you say this is cat?",
+    "tokens": [
+      "Would",
+      "you",
+      "say",
+      "this",
+      "is",
+      "cat",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "The image is hard to read visually.",
+    "tokens": [
+      "The",
+      "image",
+      "is",
+      "hard",
+      "to",
+      "read",
+      "visually",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Can this be cat",
+    "tokens": [
+      "Can",
+      "this",
+      "be",
+      "cat"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "I believe there is a horse in the picture",
+    "tokens": [
+      "I",
+      "believe",
+      "there",
+      "is",
+      "a",
+      "horse",
+      "in",
+      "the",
+      "picture"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "I think it is cow",
+    "tokens": [
+      "I",
+      "think",
+      "it",
+      "is",
+      "cow"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "The image shows a spider",
+    "tokens": [
+      "The",
+      "image",
+      "shows",
+      "a",
+      "spider"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "It seems that an elephant is in the photo.",
+    "tokens": [
+      "It",
+      "seems",
+      "that",
+      "an",
+      "elephant",
+      "is",
+      "in",
+      "the",
+      "photo",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "I cannot recognize what is shown",
+    "tokens": [
+      "I",
+      "cannot",
+      "recognize",
+      "what",
+      "is",
+      "shown"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "This image most likely shows a butterfly",
+    "tokens": [
+      "This",
+      "image",
+      "most",
+      "likely",
+      "shows",
+      "a",
+      "butterfly"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "I think it is horse",
+    "tokens": [
+      "I",
+      "think",
+      "it",
+      "is",
+      "horse"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "It seems like the image shows a chicken.",
+    "tokens": [
+      "It",
+      "seems",
+      "like",
+      "the",
+      "image",
+      "shows",
+      "a",
+      "chicken",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This is a beautiful image.",
+    "tokens": [
+      "This",
+      "is",
+      "a",
+      "beautiful",
+      "image",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Would you say this is butterfly?",
+    "tokens": [
+      "Would",
+      "you",
+      "say",
+      "this",
+      "is",
+      "butterfly",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This image most likely shows a cow",
+    "tokens": [
+      "This",
+      "image",
+      "most",
+      "likely",
+      "shows",
+      "a",
+      "cow"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "In this picture, butterfly appears clearly.",
+    "tokens": [
+      "In",
+      "this",
+      "picture",
+      ",",
+      "butterfly",
+      "appears",
+      "clearly",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The image includes dog.",
+    "tokens": [
+      "The",
+      "image",
+      "includes",
+      "dog",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "I can see a squirrel.",
+    "tokens": [
+      "I",
+      "can",
+      "see",
+      "a",
+      "squirrel",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This looks like a spider.",
+    "tokens": [
+      "This",
+      "looks",
+      "like",
+      "a",
+      "spider",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "It seems that a squirrel is in the photo.",
+    "tokens": [
+      "It",
+      "seems",
+      "that",
+      "a",
+      "squirrel",
+      "is",
+      "in",
+      "the",
+      "photo",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "This image most likely shows a cat",
+    "tokens": [
+      "This",
+      "image",
+      "most",
+      "likely",
+      "shows",
+      "a",
+      "cat"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "Looks like an elephant",
+    "tokens": [
+      "Looks",
+      "like",
+      "an",
+      "elephant"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "That is a squirrel.",
+    "tokens": [
+      "That",
+      "is",
+      "a",
+      "squirrel",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "It seems like the image shows chicken",
+    "tokens": [
+      "It",
+      "seems",
+      "like",
+      "the",
+      "image",
+      "shows",
+      "chicken"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "To me, it looks like cow",
+    "tokens": [
+      "To",
+      "me",
+      ",",
+      "it",
+      "looks",
+      "like",
+      "cow"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "A horse appears in the photo",
+    "tokens": [
+      "A",
+      "horse",
+      "appears",
+      "in",
+      "the",
+      "photo"
+    ],
+    "labels": [
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Do you think this is chicken?",
+    "tokens": [
+      "Do",
+      "you",
+      "think",
+      "this",
+      "is",
+      "chicken",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "A dog can be seen in the picture.",
+    "tokens": [
+      "A",
+      "dog",
+      "can",
+      "be",
+      "seen",
+      "in",
+      "the",
+      "picture",
+      "."
+    ],
+    "labels": [
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The picture includes a butterfly.",
+    "tokens": [
+      "The",
+      "picture",
+      "includes",
+      "a",
+      "butterfly",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "I think it is a cat.",
+    "tokens": [
+      "I",
+      "think",
+      "it",
+      "is",
+      "a",
+      "cat",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "The animal in the picture is a cow.",
+    "tokens": [
+      "The",
+      "animal",
+      "in",
+      "the",
+      "picture",
+      "is",
+      "a",
+      "cow",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "I believe there is a butterfly in the picture",
+    "tokens": [
+      "I",
+      "believe",
+      "there",
+      "is",
+      "a",
+      "butterfly",
+      "in",
+      "the",
+      "picture"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Looks like squirrel",
+    "tokens": [
+      "Looks",
+      "like",
+      "squirrel"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "Could this be sheep",
+    "tokens": [
+      "Could",
+      "this",
+      "be",
+      "sheep"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "Do you think this is sheep?",
+    "tokens": [
+      "Do",
+      "you",
+      "think",
+      "this",
+      "is",
+      "sheep",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "The image quality is poor",
+    "tokens": [
+      "The",
+      "image",
+      "quality",
+      "is",
+      "poor"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Would you say this is an elephant?",
+    "tokens": [
+      "Would",
+      "you",
+      "say",
+      "this",
+      "is",
+      "an",
+      "elephant",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This picture features dog.",
+    "tokens": [
+      "This",
+      "picture",
+      "features",
+      "dog",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Spider is in the picture.",
+    "tokens": [
+      "Spider",
+      "is",
+      "in",
+      "the",
+      "picture",
+      "."
+    ],
+    "labels": [
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "The photo contains one elephant.",
+    "tokens": [
+      "The",
+      "photo",
+      "contains",
+      "one",
+      "elephant",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "In this picture, a dog appears clearly.",
+    "tokens": [
+      "In",
+      "this",
+      "picture",
+      ",",
+      "a",
+      "dog",
+      "appears",
+      "clearly",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Horse appears in the photo.",
+    "tokens": [
+      "Horse",
+      "appears",
+      "in",
+      "the",
+      "photo",
+      "."
+    ],
+    "labels": [
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "This picture features chicken.",
+    "tokens": [
+      "This",
+      "picture",
+      "features",
+      "chicken",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Could this be a cow?",
+    "tokens": [
+      "Could",
+      "this",
+      "be",
+      "a",
+      "cow",
+      "?"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "Maybe it is an elephant.",
+    "tokens": [
+      "Maybe",
+      "it",
+      "is",
+      "an",
+      "elephant",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "The photo shows a cow.",
+    "tokens": [
+      "The",
+      "photo",
+      "shows",
+      "a",
+      "cow",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "It is elephant.",
+    "tokens": [
+      "It",
+      "is",
+      "elephant",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "This image most likely shows a sheep",
+    "tokens": [
+      "This",
+      "image",
+      "most",
+      "likely",
+      "shows",
+      "a",
+      "sheep"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "It seems that a dog is in the photo.",
+    "tokens": [
+      "It",
+      "seems",
+      "that",
+      "a",
+      "dog",
+      "is",
+      "in",
+      "the",
+      "photo",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "Is it sheep",
+    "tokens": [
+      "Is",
+      "it",
+      "sheep"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "Is it squirrel",
+    "tokens": [
+      "Is",
+      "it",
+      "squirrel"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "The image is too dark to understand",
+    "tokens": [
+      "The",
+      "image",
+      "is",
+      "too",
+      "dark",
+      "to",
+      "understand"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "From this picture, I can recognize a squirrel",
+    "tokens": [
+      "From",
+      "this",
+      "picture",
+      ",",
+      "I",
+      "can",
+      "recognize",
+      "a",
+      "squirrel"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "There is a chicken in the image",
+    "tokens": [
+      "There",
+      "is",
+      "a",
+      "chicken",
+      "in",
+      "the",
+      "image"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "It seems that cat is in the photo.",
+    "tokens": [
+      "It",
+      "seems",
+      "that",
+      "cat",
+      "is",
+      "in",
+      "the",
+      "photo",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "I think it is elephant",
+    "tokens": [
+      "I",
+      "think",
+      "it",
+      "is",
+      "elephant"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL"
+    ]
+  },
+  {
+    "text": "I think it is a butterfly.",
+    "tokens": [
+      "I",
+      "think",
+      "it",
+      "is",
+      "a",
+      "butterfly",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  },
+  {
+    "text": "In the image, a squirrel can be seen",
+    "tokens": [
+      "In",
+      "the",
+      "image",
+      ",",
+      "a",
+      "squirrel",
+      "can",
+      "be",
+      "seen"
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O",
+      "O",
+      "O"
+    ]
+  },
+  {
+    "text": "This could be a spider.",
+    "tokens": [
+      "This",
+      "could",
+      "be",
+      "a",
+      "spider",
+      "."
+    ],
+    "labels": [
+      "O",
+      "O",
+      "O",
+      "O",
+      "B-ANIMAL",
+      "O"
+    ]
+  }
+]

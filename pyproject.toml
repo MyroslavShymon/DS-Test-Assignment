@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ds-test-assignment"
+version = "0.1.0"
+description = "Test assignment with Task 1 (MNIST classification) and Task 2 (NER + image classification pipeline)"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+authors = [
+    { name = "Myroslav Shymkiv" }
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+
+[tool.isort]
+profile = "black"
+line_length = 88
+py_version = 310
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I"
+]
