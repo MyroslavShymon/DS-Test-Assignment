@@ -1,4 +1,4 @@
-# DS Test Assignment
+# Computer Vision Projects
 
 This repository contains solutions for two Data Science tasks covering machine learning, computer vision, NLP, and code organization.
 
